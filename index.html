@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>شجرة المهندسة رقية</title>
+<meta name="claude:search" content="Christmas tree page with a hacker terminal look. A boot log types out, a tree of green binary digits grows, and Arabic names appear as ornaments by decrypting from random ciphertext. Similar to a matrix terminal animation made for screenshots.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--bg:#030a05;--g:#2cff6a;--dim:#127a34;--gold:#ffd23f;--w:#eafff0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{margin:0;background:var(--bg);min-height:100%}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.6;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 20%,transparent 38%,transparent 62%,#000 80%,#000 100%);mask-image:linear-gradient(90deg,#000 0,#000 20%,transparent 38%,transparent 62%,#000 80%,#000 100%)}
+.side{position:fixed;top:0;bottom:0;z-index:1;direction:ltr;font-size:8px;line-height:1.6;color:var(--dim);white-space:pre;overflow:hidden;pointer-events:none;padding-top:8px}
+#sl{left:4px}#sr{right:4px;text-align:right}
+.side b{color:var(--g);font-weight:400;text-shadow:0 0 6px var(--g)}
+body>#log,body>#top,body>#tree,body>#ok,body>button{position:relative;z-index:2}
+body{color:var(--g);font-family:ui-monospace,Menlo,Consolas,monospace;display:flex;flex-direction:column;align-items:center;padding:16px 8px 28px;background:radial-gradient(ellipse at 50% 30%,#07210f 0%,var(--bg) 70%);min-height:100vh}
+#log{direction:ltr;text-align:left;font-size:12px;line-height:1.7;width:100%;max-width:360px;min-height:62px;color:var(--g)}
+#log .d{color:var(--dim)}
+#top{direction:rtl;margin:10px 0 2px;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;font-size:22px;font-weight:700;color:var(--gold);text-shadow:0 0 12px var(--gold);opacity:0;transition:opacity .8s;text-align:center}
+#tree{direction:ltr;width:100%;max-width:360px;display:flex;flex-direction:column;align-items:center}
+.r{font-size:11px;line-height:1.35;letter-spacing:1px;white-space:pre;color:var(--g);text-shadow:0 0 6px #1fb84e;opacity:0;animation:in .25s forwards}
+.r.n{direction:rtl;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;font-size:15px;font-weight:700;letter-spacing:0;color:var(--w);background:#0b2a14;border:1px solid var(--g);border-radius:10px;padding:1px 12px;margin:3px 0;text-shadow:0 0 8px var(--g);box-shadow:0 0 12px #1fb84e66}
+.r.n.on{color:var(--gold);border-color:var(--gold);text-shadow:0 0 8px var(--gold);box-shadow:0 0 14px #ffd23f66}
+.r.t{color:#8a5a2b;text-shadow:none}
+@keyframes in{to{opacity:1}}
+body{padding-bottom:52px}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+#scan{position:fixed;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--g),transparent);opacity:.25;z-index:1;pointer-events:none;animation:sc 6s linear infinite}
+@keyframes sc{from{top:0}to{top:100%}}
+.cn{position:fixed;width:16px;height:16px;border:0 solid var(--g);z-index:4;pointer-events:none;opacity:.7}
+.c1{top:calc(8px + env(safe-area-inset-top,0px));left:8px;border-width:2px 0 0 2px}
+.c2{top:calc(8px + env(safe-area-inset-top,0px));right:8px;border-width:2px 2px 0 0}
+.c3{bottom:calc(30px + env(safe-area-inset-bottom,0px));left:8px;border-width:0 0 2px 2px}
+.c4{bottom:calc(30px + env(safe-area-inset-bottom,0px));right:8px;border-width:0 2px 2px 0}
+#bar{position:fixed;left:0;right:0;bottom:calc(8px + env(safe-area-inset-bottom,0px));direction:ltr;text-align:center;font-size:10px;color:var(--dim);z-index:4;pointer-events:none}
+#bar b{color:var(--g);font-weight:400}
+#top{animation:pu 2s ease-in-out infinite}
+@keyframes pu{50%{text-shadow:0 0 24px var(--gold),0 0 5px var(--gold)}}
+.l{animation:bl 1.4s infinite;text-shadow:0 0 8px currentColor}
+@keyframes bl{50%{opacity:.15}}
+.r.g{color:var(--gold);text-shadow:0 0 6px var(--gold);margin-top:4px;letter-spacing:2px}
+#ok{direction:ltr;margin-top:16px;font-size:13px;color:var(--g);opacity:0;transition:opacity .6s;text-align:center}
+#ok b{color:var(--gold)}
+.cur::after{content:"█";animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+button{margin-top:18px;background:none;border:1px solid var(--dim);color:var(--dim);font:inherit;font-size:11px;padding:4px 12px;border-radius:6px}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<canvas id="snow"></canvas>
+<div id="scan"></div>
+<div class="cn c1"></div><div class="cn c2"></div><div class="cn c3"></div><div class="cn c4"></div>
+<div class="side" id="sl"></div>
+<div class="side" id="sr"></div>
+<div id="log"></div>
+<div id="top">★ المهندسة رقية ★</div>
+<div id="tree"></div>
+<div id="ok"></div>
+<button id="re">replay</button>
+<div id="bar"></div>
+<script>
+var NAMES=["أحمد","زينب","علي","مريم","حسين","فاطمة"];
+var ROWS=18, NAMEAT=[3,6,9,12,14,16];
+var sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
+var CH="0123456789abcdef#$%&@";
+function rnd(n){var s="";for(var i=0;i<n;i++)s+=CH[Math.floor(Math.random()*CH.length)];return s}
+function bits(n){var s="";for(var i=0;i<n;i++)s+=Math.random()<.5?"0":"1";return s}
+function lit(n){var s="",c=["#ffd23f","#ff4d5a","#4dd2ff"];for(var i=0;i<n;i++){if(Math.random()<.1&&n>2)s+='<span class="l" style="color:'+c[Math.floor(Math.random()*3)]+';animation-delay:'+(Math.random()*1.5).toFixed(2)+'s">●</span>';else s+=Math.random()<.5?"0":"1"}return s}
+async function typeLine(el,txt,cls){
+  var d=document.createElement("div");if(cls)d.className=cls;el.appendChild(d);
+  for(var i=0;i<txt.length;i++){d.textContent=txt.slice(0,i+1);await sleep(22)}
+}
+async function run(){
+  var log=document.getElementById("log"),tree=document.getElementById("tree"),top=document.getElementById("top"),ok=document.getElementById("ok");
+  log.innerHTML="";tree.innerHTML="";top.style.opacity=0;ok.style.opacity=0;
+  await typeLine(log,"root@trike:~$ ./grow_tree.sh");
+  await typeLine(log,"[*] generating nodes...","d");
+  await typeLine(log,"[*] decrypting trusted contacts...","d");
+  top.style.opacity=1;await sleep(500);
+  var targets=[];
+  for(var i=0;i<ROWS;i++){
+    var row=document.createElement("div");row.className="r";row.innerHTML=lit(2*i+1);
+    tree.appendChild(row);await sleep(70);
+    var k=NAMEAT.indexOf(i);
+    if(k>-1){
+      var nm=document.createElement("div");nm.className="r n";nm.textContent=rnd(NAMES[k].length+3);
+      tree.appendChild(nm);targets.push([nm,NAMES[k]]);await sleep(90);
+    }
+  }
+  for(var t=0;t<2;t++){var tr=document.createElement("div");tr.className="r t";tr.textContent="|||";tree.appendChild(tr);await sleep(80)}
+  var gf=document.createElement("div");gf.className="r g";gf.textContent="[■]  [▣▣]  [■]  [▣]";tree.appendChild(gf);await sleep(200);
+  for(var j=0;j<targets.length;j++){
+    var el=targets[j][0],name=targets[j][1];
+    for(var s=0;s<10;s++){el.textContent=rnd(name.length+3);await sleep(55)}
+    el.textContent=name;el.classList.add("on");await sleep(250);
+  }
+  ok.innerHTML="[OK] "+NAMES.length+" trusted nodes found <b>♥</b><br>Merry Christmas";
+  ok.style.opacity=1;
+}
+document.getElementById("re").onclick=run;
+run();
+
+/* side decoration: matrix rain + scrolling hex panels */
+(function(){
+  var cv=document.getElementById("bg"),cx=cv.getContext("2d"),fs=14,cols,drops;
+  function size(){cv.width=innerWidth;cv.height=innerHeight;cols=Math.ceil(cv.width/fs);drops=[];for(var i=0;i<cols;i++)drops[i]=Math.random()*-40}
+  size();addEventListener("resize",size);
+  var glyphs="01<>{}/\\|$#%";
+  setInterval(function(){
+    cx.fillStyle="rgba(3,10,5,.14)";cx.fillRect(0,0,cv.width,cv.height);
+    cx.font=fs+"px monospace";
+    for(var i=0;i<cols;i++){
+      var ch=glyphs[Math.floor(Math.random()*glyphs.length)];
+      cx.fillStyle=Math.random()<.04?"#eafff0":"#1fb84e";
+      cx.fillText(ch,i*fs,drops[i]*fs);
+      if(drops[i]*fs>cv.height&&Math.random()>.975)drops[i]=0;
+      drops[i]++;
+    }
+  },70);
+  var tags=["AES-256","RSA-4096","SSH ok","TLS 1.3","SHA-256","nmap","0 vulns","PORT 443","FIREWALL","VPN: ON"];
+  function hex(n){var s="";for(var i=0;i<n;i++)s+=Math.floor(Math.random()*16).toString(16);return s}
+  function fill(){
+    var n=Math.ceil(innerHeight/13)+1,l=[],r=[];
+    for(var i=0;i<n;i++){
+      var t=Math.random()<.12;
+      l.push(t?"<b>"+tags[Math.floor(Math.random()*tags.length)]+"</b>":"0x"+hex(4)+" "+hex(2));
+      r.push(Math.random()<.12?"<b>"+tags[Math.floor(Math.random()*tags.length)]+"</b>":hex(2)+" "+hex(4)+" ♥".slice(0,0));
+    }
+    document.getElementById("sl").innerHTML=l.join("\n");
+    document.getElementById("sr").innerHTML=r.join("\n");
+  }
+  fill();setInterval(fill,600);addEventListener("resize",fill);
+})();
+
+/* snow + status bar */
+(function(){
+  var sn=document.getElementById("snow"),sc=sn.getContext("2d"),fl=[],i;
+  function ss(){sn.width=innerWidth;sn.height=innerHeight}ss();addEventListener("resize",ss);
+  for(i=0;i<70;i++)fl.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+.8,s:Math.random()*.9+.4,p:Math.random()*6});
+  setInterval(function(){
+    sc.clearRect(0,0,sn.width,sn.height);sc.fillStyle="rgba(234,255,240,.85)";
+    for(var k=0;k<fl.length;k++){var f=fl[k];f.y+=f.s;f.p+=.03;f.x+=Math.sin(f.p)*.4;
+      if(f.y>sn.height){f.y=-4;f.x=Math.random()*sn.width}
+      sc.beginPath();sc.arc(f.x,f.y,f.r,0,6.3);sc.fill()}
+  },40);
+  var bar=document.getElementById("bar");
+  function tick(){var d=new Date(),p=function(n){return(n<10?"0":"")+n};
+    bar.innerHTML="<b>●</b> ONLINE · ping "+(8+Math.floor(Math.random()*20))+"ms · AES-256 · "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds())+" · <b>♥</b> trike"}
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
